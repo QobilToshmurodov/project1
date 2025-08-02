@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\PROJECTS\\Project1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9F74E9C4-780D-46B4-B72D-AED2DD775731}|Project1.csproj|e:\\projects\\project1\\project1.tests\\productvalidatortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F74E9C4-780D-46B4-B72D-AED2DD775731}|Project1.csproj|solutionrelative:project1.tests\\productvalidatortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductValidatorTests.cs",
+              "DocumentMoniker": "E:\\PROJECTS\\Project1\\Project1.Tests\\ProductValidatorTests.cs",
+              "RelativeDocumentMoniker": "Project1.Tests\\ProductValidatorTests.cs",
+              "ToolTip": "E:\\PROJECTS\\Project1\\Project1.Tests\\ProductValidatorTests.cs",
+              "RelativeToolTip": "Project1.Tests\\ProductValidatorTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-02T05:20:44.823Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
